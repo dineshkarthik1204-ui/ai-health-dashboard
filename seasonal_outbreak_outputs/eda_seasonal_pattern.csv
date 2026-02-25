@@ -1,0 +1,33 @@
+Season,Disease,Cases
+Post-Monsoon,Chikungunya,278.2
+Post-Monsoon,Dengue,277.1818181818182
+Post-Monsoon,Influenza,117.3
+Post-Monsoon,Viral Fever (Unspecified),111.5
+Post-Monsoon,Scrub Typhus,107.66666666666667
+Post-Monsoon,Typhoid,94.25
+Post-Monsoon,Japanese Encephalitis,73.5
+Post-Monsoon,Malaria,61.25
+Rainy,Chikungunya,302.0
+Rainy,Malaria,281.0
+Rainy,Dengue,274.0
+Rainy,Scrub Typhus,92.41176470588235
+Rainy,Typhoid,90.8
+Rainy,Influenza,89.53333333333333
+Rainy,Japanese Encephalitis,80.44444444444444
+Rainy,Viral Fever (Unspecified),79.75
+Summer,Typhoid,236.06666666666666
+Summer,Japanese Encephalitis,107.82352941176471
+Summer,Viral Fever (Unspecified),103.93333333333334
+Summer,Malaria,91.25
+Summer,Chikungunya,89.77777777777777
+Summer,Scrub Typhus,88.33333333333333
+Summer,Dengue,82.08333333333333
+Summer,Influenza,78.75
+Winter,Influenza,278.3888888888889
+Winter,Viral Fever (Unspecified),111.0
+Winter,Scrub Typhus,99.93333333333334
+Winter,Chikungunya,96.07692307692308
+Winter,Japanese Encephalitis,94.22222222222223
+Winter,Dengue,92.3076923076923
+Winter,Typhoid,91.92857142857143
+Winter,Malaria,78.26315789473684

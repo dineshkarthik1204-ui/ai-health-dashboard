@@ -1,0 +1,9 @@
+Metric,Value
+Rows,475
+StartDate,2022-01-01
+EndDate,2024-12-01
+UniqueDiseases,8
+UniqueStates,8
+UniqueDistricts,24
+MissingCases,0
+MissingSeason,0

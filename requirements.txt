@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+matplotlib
+openpyxl
+scikit-learn
+requests
+xgboost
+statsmodels
+tensorflow; python_version < "3.13"
